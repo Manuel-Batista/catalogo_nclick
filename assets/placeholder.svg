@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Imagen de producto placeholder">
+  <rect width="800" height="600" fill="#f3f4f6" />
+  <rect x="90" y="90" width="620" height="420" rx="28" fill="#ffffff" stroke="#d1d5db" stroke-width="4" />
+  <path d="M180 400c55-110 145-170 220-170s165 60 220 170" fill="#eaf5f6" />
+  <circle cx="280" cy="260" r="70" fill="#f28f3b" opacity="0.9" />
+  <rect x="190" y="170" width="400" height="70" rx="16" fill="#1f6f78" opacity="0.8" />
+  <text x="400" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#4b5563">Producto personalizado</text>
+</svg>

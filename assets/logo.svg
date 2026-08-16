@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-label="Logo NClick Creativo">
+  <defs>
+    <style>
+      .red { fill: #e31b23; }
+      .dark { fill: #2f3235; }
+      .script { font-family: 'Segoe Script', cursive; fill: #2f3235; font-size: 30px; }
+      .tagline { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; fill: #2f3235; font-size: 16px; font-weight: 700; }
+    </style>
+  </defs>
+  <g transform="translate(10 15)">
+    <polygon class="red" points="0 0 28 0 28 70 48 70 48 0 76 0 76 26 56 26 56 70 14 70 14 26 0 26" />
+    <path class="dark" d="M96 0a34 34 0 0 1 30 18h14a44 44 0 0 0-41-24c-35 0-45 38-45 60s8 44 35 44a42 42 0 0 0 37-22h-14a30 30 0 0 1-24 14c-20 0-26-18-26-32s6-32 26-32z" />
+    <polygon class="red" points="160 0 158 26 188 26 188 0 220 0 220 70 200 70 200 44 170 44 170 70 150 70 150 0" />
+  </g>
+  <text x="22" y="96" class="script">Creativo</text>
+  <text x="22" y="115" class="tagline">Vida a tus ideas</text>
+</svg>
