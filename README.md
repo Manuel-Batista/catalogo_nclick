@@ -49,6 +49,3 @@ contact: {
 - Menú adaptable a móvil, navegación por teclado y estilos de impresión.
 - Opción “Imprimir / Guardar como PDF” mediante el diálogo del navegador.
 
-## Publicar
-
-Sube todos los archivos del proyecto, incluida la carpeta `assets/` y `catalog-data.js`, a cualquier hosting estático. No existe panel de administración ni almacenamiento en el navegador: los cambios se hacen editando `catalog-data.js` y volviendo a publicar los archivos.
